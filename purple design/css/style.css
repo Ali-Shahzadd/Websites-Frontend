@@ -1,0 +1,561 @@
+.part1{
+    height: 80vh;
+    background-color: rgb(151, 115, 185);
+    background-image: url(/img/img1.jpeg);
+    background-size: cover;
+}
+.box-p1{
+    display: flex;
+}
+.box-1-1{
+    height: 65vh;
+    /* background-color:bisque; */
+    width: 35vw;
+    margin: 50px 100px;
+    color: rgb(253, 254, 255);
+}
+.box-1-2{
+    height: 8vh;
+    width: 33vw;
+    display: flex;
+    margin: 30px 0;
+    background-color: rgb(253, 252, 252);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.box-1-1 p{
+    margin: 20px 0;
+}
+.box-1-1 li{
+    list-style: none;
+    margin: 10px 0;
+
+}
+.box-1-1 li a{
+    text-decoration: none;
+    font-weight: bolder;
+    color: orange;
+}
+.box-1-2 input{
+    padding: 8px 70px;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    background-color: aliceblue;
+}
+.box-1-2 button{
+    background-color: rgb(162, 119, 240);
+    color: aliceblue;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 30px;
+    outline: none;
+    margin: 0px 10px;
+}
+
+
+.part2{
+    height: 95vh;
+    background-color: rgb(235, 230, 235);
+}
+.box-p2{
+    display: flex;
+}
+.box-2-1{
+    height: 150px;
+    width: 20vw;
+    /* background-color: rgb(199, 127, 199); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box-2-1 h1 img{
+    width: 100px;
+}
+.box-p2-1{
+    display: flex;
+}
+.box-2-img{
+    
+    height: 400px;
+    width: 310px;
+    /* background-color: rgb(145, 145, 201); */
+    margin: 50px 50px;
+    background-image: url(/img/442010810_HEADPHONES_AVATAR_3D_400.png);
+    /* background-size: 346px 417px; */
+    background-size: cover;
+    filter: contrast(20px);
+}
+.box-p2-2{
+    display: flex;
+    flex-direction: column;
+align-items: flex-end;
+margin: 60px 66px;
+}
+.box-col{
+    height: 160px;
+    width: 440px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(235, 245, 245);
+    border-radius: 20px;
+    margin: -172px 50px;
+    text-align: center;
+}
+.box-col img{
+    width: 50px;
+    border-radius: 50px;
+    margin: 20px 0;
+}
+
+.part3{
+    height: 100vh;
+    background-color: lightblue;
+}
+.box-p3{
+    display: flex;
+}
+.box-3-1{
+    height:50vh ;
+    width: 35vw;
+    margin: 100px 190px;
+    color: aliceblue;
+    /* background-color: bisque; */
+}
+.box-3-1 h1{
+    margin: 15px 0;
+}
+.box-3-1 li{
+    list-style: none;
+}
+.box-3-1 li a{
+    color: rgb(199, 74, 199);
+    font-weight: bolder;
+}
+.btn-3 button{
+    padding: 5px 15px;
+    background-color: orange;
+    color: aliceblue;
+    border: none;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+.box-3-2{
+    height: 50vh;
+    width: 50vw;
+    /* background-color: antiquewhite;÷ */
+    margin: 0px 50px;
+    background-image: url(/img/442010362_WINKING_AVATAR_3D_400.png); 
+    background-size: cover;
+    /* mix-blend-mode: multiply; */
+}
+.box-3-2 img{
+    width: 100px;
+}
+.box-p3-1{
+    display: flex;
+    justify-content: flex-end;
+}
+.box-3-3{
+    align-items: center;
+    display: flex;
+    height: 20vh;
+    background-color: aliceblue;
+    margin: -36px 57px;
+    width: 87vw;
+    /* text-align: center; */
+    border-radius: 30px;
+}
+.box-3-3 h3{
+    margin: 0px 100px;
+}
+.btn-3-1{
+margin: 50px 200px;
+}
+.btn-3-1 button{
+    background-color: rgb(130, 107, 228);
+    color: aliceblue;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 25px;
+}
+
+
+.part4{
+    height: 175vh;
+    background-color: rgb(225, 230, 233);
+}
+.part4 h4,h3{
+    font-weight: 300px;
+}
+.box-p4{
+    display: flex;
+    justify-content: center;
+}
+
+.box-4-1{
+    height: 300px;
+    width: 350px;
+    background-color: rgb(116, 80, 174);
+    border-radius: 15px;
+    margin: 20px 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: aliceblue;
+    
+}
+
+.box-4-2{
+    margin: 40px 0;
+    height: 300px;
+    width: 350px;
+    background-color: rgb(255, 146, 4);
+    border-radius: 15px;
+    margin: 20px 10px;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+    
+}
+.box-p4-1{
+    display: flex;
+    justify-content: center;
+    margin: -21px 0;
+}
+.box-4-3{
+    margin: 40px 0;
+    height: 300px;
+    width: 350px;
+    background-color: rgb(43, 220, 147);
+    border-radius: 15px;
+    margin: 20px 10px;
+    color: black;
+    display: flex;
+    text-align: center;
+
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.box-4-4{
+    margin: 40px 0;
+    height: 300px;
+    width: 350px;
+    background-color: rgb(0, 191, 255);
+    border-radius: 15px;
+    margin: 20px 10px;
+    display: flex;
+    text-align: center;
+color: aliceblue;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.text-4{
+    text-align: center;
+    margin: 100px 0;
+}
+
+.box-p4-2{
+    display: flex;
+    justify-content: center;
+}
+.box-p4-2 img{
+    width: 50px;
+    border-radius: 30px;
+}
+
+.box-4-5{
+    height: 200px;
+    width: 300px;
+    background-color: #ebf5f1;
+
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 10px;
+
+}
+.box-4-6{
+    height: 200px;
+    width: 300px;
+    background-color: #ebf5f1;
+
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 10px;
+
+}
+.box-4-7{
+    height: 200px;
+    width: 300px;
+    background-color: #ebf5f1;
+
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 10px;
+
+}
+
+.box-p4-3{
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+.box-p4-3 img{
+    width: 50px;
+    border-radius:30px ;
+}
+.box-4-8{
+    height: 200px;
+    width: 300px;
+    background-color: #ebf5f1;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 10px;
+
+}
+.box-4-9{
+    height: 200px;
+    width: 300px;
+    background-color: #ebf5f1;
+
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 10px;
+
+}
+
+.box-4-10{
+    height: 200px;
+    width: 300px;
+    background-color: #ebf5f1;
+
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 10px;
+
+}
+
+.part5{
+    height: 120vh;
+    background-image: url(/img/digital-marketing-background-illustration-icons-style-flat-web-design-41450183.jpg);
+    background-size: cover;
+}
+.box-p5{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box-5-1{
+     height: 150px;
+    width: 480px; 
+    margin: 100px 0;
+    color: #ebf5f1;
+    /* background-color: aqua; */
+}
+.img-5{
+    display: flex;
+    /* height: 100px;
+    width: 100px; */
+    margin: -590px 23px;
+}
+.part5 img{
+    width: 600px;
+    margin:-292px -780px;
+
+}
+.box-5-1 li{
+    list-style: none;
+}
+.box-5-1 li a{
+    font-weight: bolder;
+    color: #ebf5f1;
+}
+.box-5-2{
+    height: 280px ;
+    width: 481px;
+    background-color: #ebf5f1;
+}
+.input{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+.input input{
+    text-align: center;
+    padding: 5px 10px;
+    border: none;
+    margin: 0 25px;
+    outline: none;
+    border-radius: 5px;
+}
+.text-5{
+    text-align: center;
+    margin: 20px 0;
+}
+.text-5 textarea{
+    border: none;
+    outline: none;
+    border-radius: 5px;
+
+}
+
+.btn-5{
+    margin: -10px 23px;
+}
+.btn-5 button{
+padding: 10px 20px;
+border: none;
+color: aliceblue;
+border-radius: 5px;
+background-color:rgb(123, 103, 223) ;
+}
+
+.box-5-3{
+    height: 220px ;
+    width: 75vw; 
+    margin: 40px 0;
+    background-color: rgb(236, 242, 242);
+    border-radius: 10px;
+    text-align: center;
+}
+.box-5-3 li{
+    list-style: none;
+    margin: 10px 0;
+}
+.box-5-3 h1{
+    margin: 10px 0;
+}
+.btn-5-1{
+    margin: 20px 0;
+}
+.btn-5-1 button{
+    padding: 15px 25px;
+    border: none;
+    outline: none;
+    color: #ebf5f1;
+    background-color: rgb(124, 101, 207);
+    border-radius: 15px;
+}
+.box-5-3  img{
+    width: 20px;
+}
+
+
+.part6{
+    height: 85vh;
+    background-color: rgb(234, 232, 230);
+    display: flex;
+    flex-direction: column;
+}
+.text-6{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 35px 0;
+}
+.box-p6{
+    display: flex;
+    justify-content:center;
+}
+.box-6-1{
+    height: 350px;
+    width: 600px;
+    background-color: rgb(255, 255, 255);
+}
+
+.box-6-1{
+    margin: 0px 21px;
+    border-radius: 10px;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+.box-6-1 h1 i{
+    color: orange;
+} 
+.box-6-1 h1,p,img,li{
+    margin: 0px 40px;
+}
+.btn-6{
+    display: flex;
+    justify-content: center;
+    margin: 25px;
+}
+.btn-6 button{
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: none;
+    color: #ebf5f1;
+    outline: none;
+    background-color:rgb(160, 121, 232) ;
+}
+.img-6-1{
+    display: flex;
+    margin: -10px 30px;
+    justify-content: center;
+}
+.box-6-1 img{
+    width: 50px;
+    border-radius: 30px;
+    margin: 0 17px;
+}
+
+.box-6-1 li{
+    list-style: none;
+    /* margin: -30px -2px; */
+    margin: -5px 0;
+}
+.text-6-1{
+    display: flex;
+    flex-direction: column;
+    margin: 0px 29px;
+
+}
+
+footer{
+    height: 15vh;
+    background-color: black;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer h2{
+    font-size: 18px;
+    font-weight: 400;
+}

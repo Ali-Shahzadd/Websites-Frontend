@@ -1,0 +1,453 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+.part1{
+    height: 70vh;
+    background-color: black;
+    color: aliceblue;
+    background-image: url(/img/lost-places-1549096_1920.jpg);
+    background-size: cover;
+}
+.content1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.head-1{
+    margin: 200px 0;
+
+}
+.content1 h1{
+    font-size: 60px;
+    margin: 18px 2px;
+    font-weight: bolder;
+}
+.content1 h3{
+        font-size: 30px;
+        display: inline;
+        font-weight: 400;
+        margin: 30px 0;
+        margin: 0px 2px;
+        border: 1px solid blue;
+        background-color: rgb(22, 114, 234);
+        padding: 2px 7px;
+}
+.content1 p{
+    font-size:18px ;
+    margin: 20px 0;
+}
+
+.part2{
+    height: 80vh;
+    background-color: black;
+    color: aliceblue;
+    background-image: url(/img/beautiful-urban-architecture-shot-black-white.jpg);
+    background-size: cover;
+}
+.box-p2{
+display: flex;
+}
+.box-2-1{
+    height: 400px;
+    width: 420px;
+    /* background-color: aqua; */
+    margin: 80px 84px;
+}
+.box-2-1 h1{
+    margin: 15px 0;
+    font-weight: bolder;
+
+}
+.box-2-1 p{
+    font-size: 18px;
+    margin: 15px 0;
+}
+.box-2-2{
+    height: 200px;
+    font-size: 17px;
+    width: 700px;
+    /* background-color: rgb(102, 130, 130); */
+    margin: 276px -22px;
+}
+.box-2-2 p{
+    margin: 15px 0;
+
+}
+
+.part3{
+    height: 120vh;
+    background-color: black;
+    color: aliceblue;
+}
+.box-p3{
+    display: flex;
+    flex-direction: column;
+}
+.box-3-1{
+    height: 250px;
+    width: 300px;
+    background-color: aquamarine;
+    background-image: url(/img/img1.jpeg);
+    background-size: cover;
+    margin: 80px 40px;
+}
+.box-p3 h1{
+    margin: 0px 59px;
+    font-size: 30px;
+    font-weight: bolder;
+}
+.box-3-2{
+    height: 250px;
+    width: 300px;
+    background-color: rgb(178, 196, 190);
+    background-image: url(/img/img2.jpeg);
+    background-size: cover;
+    margin: 80px 40px;
+
+}
+.box-p3 h1{
+    margin: 0px 50px;
+    font-weight: bolder;
+
+}
+.box-p3-2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin: -860px 131px;
+}
+.box-p3-2 h2{
+    margin: 8px 0;
+    font-weight: bolder;
+
+}
+.box-p3-2 img{
+    width: 40px;
+    margin: 2px;
+}
+.img-3{
+    
+    background-color: rgb(12, 146, 235);
+    padding: 0px -10px;
+    margin: 6px 194px;
+    border: 2px solid rgb(12, 146, 235);
+    border-radius: 89px;
+
+}
+.box-3-3{
+    height: 150px;
+    width: 450px;
+    /* background-color: blue; */
+    margin: 30px;
+    text-align: center;
+}
+.box-3-4{
+    height: 150px;
+    text-align: center;
+    width: 450px;
+    /* background-color: blue; */
+    margin: 30px;
+}
+.box-3-5{
+    height: 150px;
+    text-align: center;
+    width: 450px;
+    /* background-color: blue; */
+    margin: 30px;
+}
+.box-3-6{
+    height: 150px;
+    width: 450px;
+    /* background-color: blue; */
+    margin: 75px 0;
+
+    text-align: center;
+}
+.btn-3{
+    margin: -92px 329px;
+}
+.btn-3 button{
+    background-color: rgb(12, 146, 235);
+    padding: 8px 20px;
+    border: none;
+    color: aliceblue;
+    cursor: pointer;
+}
+.btn-3 button:hover{
+    background-color: rgb(9, 69, 181);
+}
+
+
+.part4{
+    height: 40vh;
+    background-color: antiquewhite;
+}
+.box-p4{
+    display: flex;
+}
+.box-4-1{
+    height: 40vh;
+    width: 25vw;
+    background-color: aqua;
+    background-image: url(/img/architecture-3180105_1920.jpg);
+    background-size: cover;
+}
+.box-4-2{
+    height: 40vh;
+    width: 25vw;
+    background-color: rgb(162, 194, 194);
+    background-image: url(/img/mihail-ribkin-dBakyHCqQMA-unsplash.jpg);
+    background-size: cover;
+}
+.box-4-3{
+    height: 40vh;
+    width: 25vw;
+    background-color: rgb(95, 105, 105);
+    background-image: url(/img/zebra.jpeg);
+    background-size: cover;
+}
+.box-4-4{
+    height: 40vh;
+    width: 25vw;
+    background-color: rgb(37, 40, 40);
+    background-image: url(/img/building-1089861_1920.jpg);
+    background-size: cover;
+}
+
+
+.part5{
+    height: 60vh;
+    background-color: rgb(0, 98, 255);
+    color: aliceblue;
+}
+.box-p5{
+    display: flex;
+    justify-content: flex-end;
+}
+.box-5-1{
+    height: 60vh;
+    width: 95vw;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.box-5-1 h1{
+    margin: 0 1050px;
+    font-size: 40px;
+    font-weight: bolder;
+
+}
+.box-5-2 p{
+    margin: -93px 0px;
+}
+.box-5-2{
+    height: 200px;
+    margin: 35px 250px;
+    width: 400px;
+    /* background-color: aqua; */
+}
+.img-5-1{
+    height: 99px;
+    width: 106px;
+    margin: 0px 448px;
+    border-radius: 110px;
+    background-color: antiquewhite;
+background-image: url(/img/tom.jpeg);
+    background-size: cover;
+}
+.img-5-2{
+    height: 99px;
+    width: 106px;
+    margin: 0px 448px;
+    border-radius: 110px;
+    background-color: antiquewhite;
+    background-image: url(/img/leo.jpeg);
+    background-size: 100px 100px;
+}
+.box-5-3{
+    height: 200px;
+    margin: 35px 250px;
+    width: 400px;
+    /* background-color: aqua; */
+}
+.box-5-3 p{
+    margin: -93px 0px;
+
+}
+
+.part6{
+    height: 15vh;
+    background-color: rgb(31, 30, 30);
+}
+.box-p6{
+    display: flex;
+}
+.icon-1{
+    height: 15vh;
+    width: 16.6vw;
+    /* background-color: bisque; */
+    text-align: center;
+}
+.icon-1 i{
+    margin: 50px 0;
+    font-size: 40px;
+    cursor: pointer;
+}
+.fa-facebook{
+    color:rgb(0, 98, 255) ;
+}
+.fa-facebook:hover{
+    color: rgb(6, 70, 197);
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+.fa-instagram{
+    color: rgb(218, 28, 59);
+}
+.fa-instagram:hover{
+    color: rgb(163, 16, 65);
+    transform: translateY(-10px);
+    transition: 0.5s;
+
+}
+.fa-twitter{
+    color: rgb(33, 33, 196);
+}
+.fa-twitter:hover{
+    color: blue;
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+.fa-youtube{
+    color: rgb(220, 21, 21);
+}
+.fa-youtube:hover{
+    color: rgb(171, 6, 6);
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+.fa-google{
+    color: green;
+}
+.fa-google:hover{
+    color: darkgreen;
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+.fa-github{
+    color: orange;
+}
+.fa-github:hover{
+    color: darkorange;
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+.part7{
+    height: 60vh;
+    background-color: black;
+}
+
+.box-p7{
+    display: flex;
+    justify-content: center;
+}
+.box-7-1{
+    height: 66vh;
+    width: 80vw;
+    margin: 57px 0;
+    background-color: rgb(211, 214, 216);
+    display: flex;
+    justify-content: space-around;
+}
+.box-7-2{
+    height: 150px;
+    width: 300px;
+    margin: 43px -68px;
+    /* background-color: aqua; */
+}
+.box-7-2 h1{
+    color: rgb(67, 66, 66);
+    margin: 10px 0;
+}
+.box-7-2 a{
+    text-decoration: none;
+    color: rgb(0, 85, 255);
+    font-size: 18px;
+}
+.box-7-2 li{
+    list-style: none;
+    margin: 10px 0;
+    color: rgb(75, 73, 73);
+}
+.box-7-3{
+    height: 60vh;
+    width: 600px;
+    margin: 26px 0;
+   
+}
+.box-7-3 h4{
+font-weight: 400;
+color: rgb(167, 163, 163);
+font-weight: bolder;
+
+}
+.input-7{
+    display: flex;
+    flex-direction: column;
+}
+.input-7 input{
+    padding: 10px 0px;
+    border: none;
+    margin: 20px 0;
+    background: transparent;
+    border-bottom: 2px solid black;
+}
+.input-7 textarea{
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid black;
+}
+.btn-7 button{
+padding: 10px 40px;
+background-color: rgb(5, 77, 201);
+border: none;
+color: aliceblue;
+cursor: pointer;
+margin: 30px 0;
+}
+.btn-7 button:hover{
+    background-color: blue;
+}
+.follow{
+    color: rgb(48, 153, 244);
+   margin: 100px 0;
+    
+}
+.icon-7{
+    display: flex;
+}
+.icon-7 li{
+    list-style: none;
+    margin: 10px 10px;
+}
+.icon-7 li i{
+    font-size: 25px;
+    cursor: pointer;
+}
+.follow p{
+    color: black;
+    margin: 10px 0;
+}
+.part8{
+    height: 20vh;
+    background-color: antiquewhite;
+    background-image: url(/img/new-york-2381613_1920.jpg);
+    background-size: cover;
+}

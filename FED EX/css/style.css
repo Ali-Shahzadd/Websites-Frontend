@@ -1,0 +1,155 @@
+*{
+    font-family: 'Roboto', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+section{
+    background-image:url(/img/sky-3130710_1920.jpg);
+    mix-blend-mode: darken;
+}
+section::after{
+    content: " ";
+    position: absolute; 
+    background-color: rgba(0,0,0,0.55);
+}
+.navbar{
+    height: 90px;
+    background-color: rgb(99, 64, 196);
+    display: flex;
+    justify-content: space-between;
+    color: aliceblue;
+}
+.navbar li{
+    list-style: none;
+    padding: 0px 20px;
+    cursor: pointer;
+    font-size: 18px;
+}
+.logo{
+display: flex;
+}
+.logo img{
+    height: 57px;
+    width: 133px;
+    margin: 10px;
+}
+.logo h1{
+    margin: 28px 18px;
+}
+.nav-2{
+    margin: 30px 0px;
+
+}
+.nav-2 ul{
+    display: flex;
+}
+.nav-2 ul li{
+    padding: 0px 28px;
+}
+.nav-2 ul li i{
+    margin: -3px 9px;
+}
+.nav-3{
+margin: 30px 24px;
+}
+.nav-3 ul{
+    display: flex;
+    margin: 0px 30px;
+}
+.nav-3 ul li{
+    padding: 0px 2px;
+}
+.nav-3 i{
+    font-size: 28px;
+    padding: 0px 15px;
+    cursor: pointer;
+}
+.part1{
+    height: 100vh;
+    background-color: rgb(172, 172, 37);
+}
+.heading-1{
+    display: flex;
+    justify-content: center;
+    padding: 81px 0px;
+
+}
+.heading-1 h3{
+    font-size: 80px;
+    font-weight: 100;
+}
+.box{
+    display: flex;
+    justify-content: center;
+}
+.box h4{
+font-size: 20px;
+margin: 9px 0px;
+}
+.box i{
+    font-size: 65px;
+    /* color: aliceblue; */
+    border: black;
+    /* margin: 22px; */
+}
+.box-1{
+    height: 200px;
+    width: 220px;
+    background: #f3f1f1;
+    /* display: flex; */
+    text-align: center;
+}
+.box-2{
+  text-align: center;
+    height: 240px;
+    margin: -25px 0px;
+    top: 8px;
+    width: 250px;
+    background-color: rgb(120, 53, 213);
+}
+.shipping-1{
+    margin: 55px 0px;
+}
+.shipping-2{
+    margin: 81px 0px;
+}
+.shipping-3{
+    margin: 50px 0px;
+}
+.input{
+    margin: 57px;
+    text-align: center;
+}
+.input input{
+    
+    padding: 21px 234px;
+    border: transparent;
+    cursor: pointer;
+}
+.btn{
+    padding: 2px 2px;
+}
+.input button{
+    padding: 18px 48px;
+    margin: 0 -8px;
+    border: transparent;
+    background-color: rgb(255, 145, 0);
+    color: #f3f1f1;
+    font-size: 20px;
+    cursor: pointer;
+}
+.input button:hover{
+    background-color: rgb(206, 112, 5);
+    color: #f3f1f1;
+}
+.last{
+    text-align: center;
+    margin: -46px;
+}
+.last h5{
+    color: #f3f1f1;
+}

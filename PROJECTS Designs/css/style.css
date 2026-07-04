@@ -1,0 +1,552 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.navbar {
+    height: 10vh;
+    /* background-color: antiquewhite; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar ul li {
+    list-style: none;
+    margin: 0 30px;
+    font-size: 20px;
+}
+
+.navbar ul li a {
+    font-weight: 600;
+     color: black; 
+    text-decoration: none;
+}
+a:nth-child(){
+    color: gray;
+}
+
+.part1 {
+    height: 33vh;
+    /* background-color: aquamarine; */
+    display: flex;
+    flex-direction: column;
+}
+
+.box-p1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+    flex-direction: column;
+}
+
+.box-head-1 {
+    /* align-items: center; */
+    height: 70px;
+    width: 280px;
+    border-radius: 60px;
+    background-color: rgb(100, 213, 228);
+}
+
+.box-1-1 {
+    height: 60px;
+    width: 600px;
+    /* background-color: aqua; */
+    margin: -65px 0;
+}
+
+.box-1-1 h1 {
+    font-size: 50px;
+    font-weight: bolder;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.btn-1 {
+    margin: 100px 0;
+
+}
+
+.btn-1 button {
+    background-color: rgb(15, 86, 208);
+    color: aliceblue;
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 15px 30px;
+    border: none;
+}
+.btn-1 button:hover{
+    background-color: rgb(31, 31, 220);
+}
+.part2 {
+    height: 100vh;
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: column;
+}
+
+.box-p2 {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px;
+}
+
+.box-2-1 {
+    height: 300px;
+    width: 300px;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    background-image: url(/img/handsome-bearded-guy-posing-against-white-wall.jpg);
+    background-size: 319px 302px;
+}
+
+.box-2-2 {
+    height: 300px;
+    width: 700px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    background-image: url(/img/top-view-desk-with-notebook-laptop.jpg);
+    background-size: cover;
+}
+
+.box-2-3 {
+    height: 300px;
+    width: 700px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    background-image: url(/img/2.jpeg);
+    background-size: cover;
+}
+
+.box-2-4 {
+    height: 300px;
+    width: 300px;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: rgb(229, 160, 21);
+    display: flex;
+    flex-direction: column;
+    /* align-self: center; */
+    justify-content: center;
+}
+
+.box-2-4 h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px 20px;
+}
+
+.box-2-4 p {
+    margin: 20px 20px;
+}
+
+.box-2-4 li {
+    list-style: none;
+    margin: 20px 20px;
+}
+
+.box-2-4 li a {
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+
+.part3 {
+    height: 80vh;
+    background-color: rgb(218, 232, 227);
+    display: flex;
+    flex-direction: column;
+}
+
+.box-p3 {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+    /* align-items: center; */
+}
+
+.box-3-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 260px;
+    width: 700px;
+    border-radius: 20px;
+    margin: 20px 0;
+    /* background-color: antiquewhite; */
+}
+
+.box-3-1 h1 {
+    margin: 20px 20px;
+    font-size: 40px;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.box-3-1 p {
+    margin: 10px 20px;
+    font-weight: 500;
+}
+
+.box-3-2 {
+    height: 300px;
+    width: 300px;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: rgb(229, 160, 21);
+    background-image: url(/img/close-up-portrait-attractive-young-woman-isolated.jpg);
+    background-size: 311px 300px;
+}
+
+.box-3-3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 250px;
+    width: 250px;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: rgb(119, 175, 196);
+}
+
+.box-3-3 i {
+    font-size: 40px;
+    color: rgb(119, 175, 196);
+
+    margin: 3px 12px;
+}
+
+.box-3-3 h3 {
+    margin: 30px 20px;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.box-3-3 p {
+    margin: 10px 20px;
+}
+
+
+.box-3-4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 250px;
+    width: 250px;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: rgb(229, 160, 21);
+}
+
+.box-3-4 h3 {
+    margin: 30px 20px;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.box-3-4 p {
+    margin: 10px 20px;
+}
+
+.box-3-4 i {
+    /* border: 2px solid black; */
+    /* border-radius: 30px; */
+    font-size: 40px;
+    color: darkorange;
+    margin: 3px 18px;
+}
+
+.box-icon {
+    /* border: 2px solid black; */
+    border-radius: 70px;
+    background-color: aliceblue;
+    height: 48px;
+    width: 65px;
+    margin: 0 16px;
+}
+
+
+.box-3-5 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 250px;
+    width: 250px;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: rgb(174, 174, 172);
+}
+
+.box-3-5 h3 {
+    margin: 30px 20px;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.box-3-5 p {
+    margin: 10px 20px;
+}
+
+.box-3-5 i {
+    font-size: 40px;
+    color: rgb(174, 174, 172);
+    margin: 3px 14px;
+}
+
+.part4{
+    height: 90vh;
+    /* background-color: chocolate; */
+    display: flex;
+    flex-direction: column;
+
+}
+.box-p4{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px;
+}
+.box-4-1 {
+    height: 300px;
+    width: 300px;
+    color: aliceblue;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: rgb(37, 96, 222);
+    display: flex;
+    flex-direction: column;
+    
+}
+.box-4-1-1{
+    height: 140px;
+    margin: 42px 45px;
+    width: 80px;
+    background-color: aqua;
+    border-radius: 80px;
+    background-image: url(/img/depositphotos_316080368-stock-photo-chinese-woman-wearing-turtleneck-sweater.jpg);
+    background-size: 88px 141px;
+}
+.box-4-1 h3{
+    margin: 30px 20px;
+    font-weight: bolder;
+}
+.box-4-1 p{
+    margin: 10px 20px;
+}
+.box-4-1 li{
+    list-style: none;
+    margin: 3px 20px;
+}
+.box-4-1 li a {
+    font-weight: bolder;
+    text-decoration: none;
+    color: aliceblue;
+}
+
+
+.box-4-2 {
+    height: 300px;
+    width: 700px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    background-image: url(/img/istockphoto-1128198768-612x612.jpg);
+    background-size: cover;
+   
+}
+
+.box-4-3{
+    height: 300px;
+    width: 700px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    background-image: url(/img/top-view-desk-with-notebook-laptop.jpg);
+    background-size: cover;
+}
+
+.box-4-4 {
+    height: 300px;
+    width: 300px;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: rgb(229, 160, 21);
+    background-image: url(/img/pleased-relaxed-woman-touching-neck-smiling-got-rid-pain_176420-20795.avif);
+    background-size: 297px 306px;
+    
+}
+
+.part5{
+    height: 20vh;
+    background-color: rgb(218, 232, 227);
+    
+}
+
+.box-p5{
+    display: flex;
+}
+.box-5-1{
+    height: 20vh;
+    width: 25vw;
+    /* background-color: antiquewhite; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 10px;
+}
+
+.box-5-1 h1{
+    font-size: 60px;
+    color: rgb(255, 170, 0);
+}
+.box-5-1 h4{
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.part6{
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    /* background-color: darkcyan; */
+}
+.box-p6{
+    display: flex;
+    justify-content: center;
+}
+.box-6-1{
+    height: 260px;
+    width: 700px;
+    border-radius: 20px;
+    margin: 20px 0;
+    background-color: antiquewhite;
+    background-image: url(/img/digital.jpeg);
+    background-size: 700px 272px;
+}
+
+.box-6-2{
+    height: 300px;
+    width: 300px;
+    margin: 20px 30px;
+    border-radius: 20px;
+    background-color: rgb(229, 160, 21);
+}
+.box-6-2 h3{
+    margin: 20px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.img-6{
+    margin: 0 20px;
+}
+.box-6-2 img{
+    width: 120px;
+    height: 100px;
+    border-radius: 100px;
+}
+.box-6-2 p{
+    margin: 0 20px;
+}
+.box-6-2 li{
+    list-style: none;
+    margin: 10px 20px;
+}
+.box-6-2 li a{
+    font-weight: bolder;
+    text-decoration: none;
+    color: rgb(49, 49, 203);
+}
+.box-6-3{
+    height: 300px;
+    width: 300px;
+    margin: 0 30px;
+    border-radius: 20px;
+    background-color: rgb(229, 160, 21);
+    background-image: url(/img/man.avif);
+    background-size: 300px 300px;
+}
+.box-6-4{
+    height: 260px;
+    width: 700px;
+    border-radius: 20px;
+    margin: 20px 0;
+    background-color: antiquewhite;
+    background-image: url(/img/com.png);
+    background-size: 693px 258px;
+}
+
+.part7{
+    height: 50vh;
+    /* background-color: darksalmon; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-p7{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-head-7{
+    height:70px;
+    width: 500px;
+    background-color: rgb(100, 213, 228);
+    border-radius: 70px;
+}
+.box-7-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    width: 700px;
+    /* background-color: antiquewhite; */
+    margin: -40px;
+    
+    
+}
+.box-7-1 h1{
+    font-size: 50px;
+     /* margin: -70px 0;  */
+}
+.btn-7{
+    margin: 80px 0;
+}
+.btn-7 button{
+    background-color: rgb(24, 83, 221);
+    color: aliceblue;
+padding: 20px 40px;
+border-radius: 50px;
+border: none;
+cursor: pointer;
+}
+
+.btn-7 button:hover{
+    background-color: blue;
+}
+footer{
+    display: flex;
+}
+.footer{
+    height: 10vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer li{
+    list-style: none;
+    font-weight: bolder;
+    color: aliceblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}

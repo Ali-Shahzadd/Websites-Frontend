@@ -1,0 +1,622 @@
+body{
+    font-family: 'Source Sans Pro', sans-serif;
+}
+.part1{
+    height: 80vh;
+    background-color: lightgreen;
+    display: flex;
+    justify-content: center
+}
+.head-1{
+margin:100px 50px ;
+}
+.head-1 h1{
+    font-weight: bolder;
+    font-size: 10rem;
+}
+.head-1 h2{
+    font-weight: bolder;
+}
+.head-1 hr{
+    width: 30%;
+    height: 7px;
+    border: 0 none;
+    background-color: black;
+}
+.head-1 p{
+    padding: 0 25px;
+}
+
+.part2{
+    height: 100vh;
+    background-color: rgba(195, 197, 199, 0.479);
+}
+
+.box-p2{
+    display: flex;
+}
+.box-2-1{
+    height: 150px;
+    width: 150px;
+    background-color: lightgreen;
+    color: black;
+    margin: 60px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.box-2-1 h1{
+    font-size: 50px;
+font-weight: bolder;
+}
+
+.box-2-2{
+    height: 250px ;
+    width: 36vw;
+    /* background-color: lightgreen; */
+    color: black;
+    margin: 40px 0;
+}
+.box-2-2 h1{
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+.box-p2-1{
+    display: flex;
+    margin: -60px 68px;
+justify-content: flex-end;
+    justify-content: flex-end;
+}
+.box-2-3{
+    height: 200px;
+    width: 200px;
+    background-color: lightgreen;
+    color: black;
+    margin: 40px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(/img/img1.jpeg);
+    background-size: cover;
+
+}
+.box-2-4{
+    height: 200px;
+    width: 200px;
+    background-color: lightgreen;
+    color: black;
+    margin: 40px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(/img/img2.jpeg);
+    background-size: cover;
+
+}
+.box-2-5{
+    height: 200px;
+    width: 200px;
+    background-color: lightgreen;
+    color: black;
+    margin: 40px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(/img/img3.jpeg);
+    background-size: cover;
+
+}
+.box-2-6{
+    height: 200px;
+    width: 200px;
+    background-color: lightgreen;
+    color: black;
+    margin: 40px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(/img/img4.jpeg);
+    background-size: cover;
+
+}
+.part3{
+height: 80vh;
+background-color: black;
+display: flex; 
+flex-direction: column;
+}
+.btn-3{
+   display: flex;
+   margin: 70px;
+    width: 70px;
+}
+.btn-3 button{
+    
+    padding: 8px 30px;
+    background-color: lightgreen;
+    border: none;
+    outline: none;
+    font-weight: bolder;
+}
+.btn-3 button:hover{
+    background-color: rgb(39, 163, 39);
+}
+.box-p3{
+    display: flex;
+}
+.box-3-1{
+    height: 200px;
+    width: 700px;
+    margin: 0px 70px;
+    /* background-color: antiquewhite; */
+    color: aliceblue;
+}
+.box-3-1 h1{
+    font-size: 30px;
+}
+
+.box-3-2{
+    height: 180px;
+    width: 230px;
+    background-color: lightgreen;
+    display: flex;
+    margin: 0px 70px;
+    justify-content: center;
+    align-items: center;
+}
+.box-3-2 h1{
+    font-size: 70px;
+    font-weight: bolder;
+}
+.box-3-3{
+    height: 200px;
+    width: 700px;
+    margin: 30px 0px;
+    
+    /* background-color: antiquewhite; */
+    color: aliceblue;
+    
+}
+.part4{
+    height: 30vh;
+    background-color: lightgreen;
+}
+.part5{
+height: 50vh;
+background-color: rgb(219, 219, 219);
+
+}
+
+.box-p5{
+    display: flex;
+    justify-content: center;
+}
+.box-5-1{
+    height: 492px ;
+    width: 380px;
+    background-color: rgb(219, 219, 219);
+
+    display: flex;
+    margin: -161px 15px;
+    justify-content: center;
+    flex-direction: column; 
+}
+.box-5-1 li{
+    list-style: none;
+    color: lightgreen;
+    font-weight: bolder;
+
+}
+.box-5-1 h2 ,li, p{
+margin: 3px 31px;
+}
+.box-5-1-1{
+    height: 220px;
+    margin: 11px 31px;
+    width: 320px;
+    background-color: aqua;
+    background-image: url(/img/ps1.jpeg);
+    background-size: cover;
+}
+.box-5-1-2{
+    height: 220px;
+    margin: 11px 31px;
+    width: 320px;
+    background-color: aqua;
+    background-image: url(/img/ps2.jpeg);
+    background-size: cover;
+}
+.box-5-1-3{
+    height: 220px;
+    margin: 11px 31px;
+    width: 320px;
+    background-color: aqua;
+    background-image: url(/img/ps3.jpeg);
+    background-size: cover;
+}
+.icon-5{
+    margin: 5px 31px;
+    font-size: 20px;
+
+}
+.icon-5 i{
+    margin: 0 3px;
+    cursor: pointer;
+}
+.fa-facebook-f:hover{
+    color:rgb(10, 90, 240) ;
+    font-size:23px ;
+}
+.fa-twitter:hover{
+color: rgb(61, 61, 227);
+font-size:23px ;
+
+}
+.fa-instagram:hover{
+    color: rgb(213, 39, 97);
+    font-size:23px ;
+
+}
+.list{
+    margin: 180px 31px;
+}
+.list li{
+    list-style: none;
+}
+.list li a{
+    text-decoration: none;
+    font-weight: bolder;
+    color: black;
+}
+
+
+.part6{
+    height: 60vh;
+    background-color: rgb(219, 219, 219);
+
+    display: flex;
+    flex-direction: column;
+}
+.part6 h1{
+    font-weight: bolder;
+    margin: 30px 50px;
+    font-size: 35px;
+}
+.box-p6{
+    display: flex;
+    justify-content: center;
+}
+.box-p6 li{
+    list-style: none;
+}
+.box-p6 h1{
+    margin: 25px 30px;
+}
+.box-p6 li a{
+    font-weight:500;
+    text-decoration: none;
+    color: rgb(165, 160, 160);
+}
+.box-p6 p{
+    margin: 10px 30px;
+}
+.box-6-1{
+    height: 340px;
+    width: 260px;
+    background-color: rgb(243, 244, 244);
+
+}
+
+.box-6-2{
+    height: 340px;
+    width: 260px;
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+}
+.box-6-3{
+    height: 340px;
+    width: 260px;
+    background-color: rgb(243, 244, 244);
+}
+
+.box-6-4{
+    height: 340px;
+    width: 260px;
+    background-color: rgb(243, 244, 244);
+
+}
+.box-icon{
+    border: 2px solid lightgreen;
+    background-color: lightgreen;
+    border-radius: 40px;
+    margin: 29px 27px;
+    width: 57px;
+    height: 52px;
+
+}
+.box-6-1 i{
+    font-size: 40px;
+    margin: 2px 10px;
+}
+.box-6-1 li{
+    font-weight: bolder;
+    font-size: 17px;
+}
+.box-6-2 i{
+    font-size: 40px;
+    margin: 2px 7px;
+    color: black;
+}
+.box-6-2 li{
+    font-weight: bolder;
+    font-size: 17px;
+}
+.box-6-3 i{
+    font-size: 40px;
+    margin: 2px 10px;
+}
+.box-6-3 li{
+    font-weight: bolder;
+    font-size: 17px;
+}
+.box-6-4 i{
+    font-size: 40px;
+    margin: 2px 2px;
+}
+.box-6-4 li{
+    font-weight: bolder;
+    font-size: 17px;
+}
+
+.part7{
+    height: 60vh;
+    background-color: lightgreen;
+    display: flex;
+    flex-direction: column;
+}
+.box-p7{
+    display: flex;
+}
+.part7 h1{
+    font-weight: bolder;
+    margin: 10px 50px;
+}
+.part7 li{
+    list-style: none;
+    font-weight: 500;
+    margin: 30px 50px;
+}
+.box-7-1{
+    height: 262px;
+    border: 15px solid black;
+    border-radius: 150px;
+    width: 259px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 13px 60px;
+}
+.box-7-1 i{
+    font-size: 150px;
+   
+}
+.box-7-2{
+    height: 300px;
+    width: 900px;
+    /* background-color: bisque; */
+    margin: 30px 20px;
+}
+.box-7-2 p{
+    font-weight: 500;
+    margin: 10px 0;
+}
+.btn-7{
+margin: 50px 0;
+}
+.btn-7 button{
+    background-color: black;
+    color: aliceblue;
+    border: none;
+    outline: none;
+    padding: 8px 30px;
+
+}
+
+
+.part8{
+    height: 120vh;
+    background-color: rgb(218, 222, 226);
+    display: flex;
+    flex-direction: column;
+
+}
+
+.box-p8{
+    display: flex;
+    margin: 40px 40px;
+}
+.box-8-1{
+    height: 300px ; 
+    width: 350px;
+    background-color: rgb(69, 76, 76);
+    margin: 0px 20px;
+    background-image: url(/img/architecture-gc6fe48cbd_1920.jpg);
+    background-size: cover;
+}
+
+.box-8-2{
+    height: 300px ; 
+    width: 350px;
+    background-color: rgb(5, 67, 67);
+    margin: 0px 20px;
+    background-image: url(/img/building-1089861_1920.jpg);
+    background-size: cover;
+}
+.box-p8-1{
+    display: flex;
+     margin: 40px 40px;
+}
+.box-8-3{
+    height: 300px ; 
+    width: 350px;
+    background-color: rgb(77, 184, 184);
+    margin: -45px 20px;
+    background-image: url(/img/building-gce55ac567_1920.jpg);
+    background-size: cover;
+}
+
+.box-8-4{
+    height: 300px ; 
+    width: 350px;
+    background-color: rgb(62, 120, 120);
+    margin: -45px 20px;
+    background-image: url(/img/house-g5fcedc268_1920.jpg);
+    background-size: cover;
+}
+.box-8-5{
+    height: 100px;
+    width: 700px;
+    /* background-color: rgb(179, 131, 69); */
+
+}
+
+.part9{
+    height: 60vh;
+    background-color: rgb(218, 222, 226);
+    display: flex;
+    flex-direction: column;
+
+}
+.part9 h1{
+    margin: 0px 100px;
+    font-size: 35px;
+    font-weight: bolder;
+}
+.box-p9{
+    display: flex;
+    margin: 50px 100px;
+}
+.box-m-9{
+    display: flex;
+}
+.box-9-1{
+    height: 100px;
+    width: 500px;
+    /* background-color: aqua; */
+     display: flex; 
+    margin:10px 0px;
+}
+
+
+.box-9-2{
+    height: 100px;
+    width: 500px;
+    /* background-color: aqua; */
+     display: flex; 
+    margin:10px 80px;
+}
+.img-9{
+    display: flex;
+}
+.img-9 img{
+    width: 75px;
+}
+.img-9-1{
+    display: flex;
+}
+.img-9-1 img{
+    width: 75px;
+}
+
+
+.part10{
+    height: 80vh;
+    background-color: black;
+}
+.box-p10{
+    display: flex;
+    color: aliceblue;
+}
+.box-10-1{
+    margin: 50px 80px;
+    height: 50vh;
+    width: 45vw;
+    /* background-color: aqua; */
+}
+.box-10-1 h2{
+    font-weight: bolder;
+    margin: 0 20px;
+}
+.box-10-1 h2{
+    margin: 10px 0;
+    font-weight: bold;
+
+}
+.box-10-1 h4 i{
+    font-size:50px ;
+    margin: 20px 20px;
+    color: lightgreen;
+}
+.box-10-1 p{
+    margin: 20px 0;
+}
+.box-10-2{
+    background-color: antiquewhite;
+    height: 400px ;
+    width: 400px;
+    margin: 100px 20px;
+    background-image: url(/img/desktop-wallpaper-peaky-blinders-black-and-white-peaky-blinders-computer.jpg);
+    background-size: 401px 406px;
+    background-repeat: no-repeat;
+}
+
+.part11{
+    height: 35vh;
+    background-color: lightgreen;
+    display: flex;
+    flex-direction: column;
+}
+.part11 h1{
+    color: black;
+    margin: 50px 70px;
+}
+.part11 li{
+    list-style: none;
+    margin: -30px 70px;
+
+}
+.input-11{
+    margin: 59px 10px;
+    display: flex;
+}
+.input-11 input{
+    padding:10px 45px;
+    border: none;
+    margin: 0 30px;
+
+}
+.btn-11{
+    margin: 0 30px;
+}
+.btn-11 button{
+    background-color: black;
+    color: aliceblue;
+    border: none;
+    padding: 10px 30px;
+}
+.btn-11 button:hover{
+    background-color: rgb(28, 27, 27);
+}
+.footer{
+    height: 13vh;
+    background-color: black;
+     color: aliceblue;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.footer li{
+    list-style: none;
+}

@@ -1,0 +1,336 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+.part1{
+    height: 70vh;
+    background-color: aqua;
+    background-image: url(/IMG/still-life-3721652_1920.jpg);
+    background-repeat: no-repeat;
+    /* background-size: 1000px 1000px; */
+    /* background-position:center ; */
+}
+.box{
+    display: flex;
+}
+.box-1{
+    /* background-color: antiquewhite; */
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    margin: 115px 87px;
+    width: 466px;
+    justify-content: center;
+}
+.box-1 p{
+    color: aliceblue;
+}
+.box-1 button {
+    margin: 19PX -1px;
+    padding: 14px 13px;
+    border: transparent;
+    background-color: rgb(215, 136, 18);
+    font-weight: 600;
+    cursor: pointer;
+}
+.box-1 button:hover{
+    background-color: darkorange;
+}
+.h-1{
+    padding: 13px 1px;
+    color: aliceblue;
+}
+
+.part2{
+    height: 50vh;
+    background-color: rgb(184, 141, 85);
+    display: flex;
+}
+.box2{
+    color: aliceblue;
+    height: 50vh;
+    width: 50vw;
+    background-color: rgb(39, 41, 40);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.box3{
+    color: aliceblue;
+    height: 50vh;
+    width: 50vw;
+    background-color: rgb(27, 29, 28);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.box3 button{
+    background-color: orange;
+    outline: none;
+    font-weight: 600;
+    padding: 10px 13px;
+    cursor: pointer;
+    border: transparent;
+}
+.box3 button:hover{
+    background-color: darkorange;
+}
+.hr{
+    width: 70px;
+    height: 4px;
+    border: none;
+    margin-right: auto;
+    /* margin: 35px 0px; */
+    margin-left: auto;
+    /* margin-top: 200px;
+    margin-bottom: 200px; */
+    background-color: orange;
+
+}
+.studio{
+    margin: 25px 0px;
+}
+.part2 p{
+
+    margin: 31px 0px;
+}
+
+.part3{
+    height: 50vh;
+    background-color: aquamarine;
+}
+.p1{
+    height: 50vh;
+    width: 35vw;
+    padding: 0 34px;
+    background-color: rgb(216, 214, 210);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+}
+.p1 button{
+    background-color: orange;
+    outline: none;
+    font-weight: 600;
+    padding: 10px 13px;
+    cursor: pointer;
+    border: transparent;
+    /* margin: 25px 13px; */
+}
+.p1 button:hover{
+    background-color: darkorange;
+}
+.p1 p{
+    margin: 18px 0px;
+}
+.hr2{
+    background-color: orange;
+    width: 70px;
+    height: 4px;
+    border: none;
+    margin: 9px 8px;
+
+}
+.horizontal{
+    display: flex;
+}
+.img-2{
+background-color: black;
+width: 100vw;
+background-image: url(/IMG/pottery-1283146_1280.jpg);
+background-size: cover;
+}
+.img-3{
+    background-color: black;
+    width: 100vw;
+    background-image: url(/IMG/tea-1869716_1920.jpg);
+    background-size: cover;  
+}
+.p2{
+    height: 50vh;
+    width: 35vw;
+    padding: 0 34px;
+    color: aliceblue;
+    background-color: rgb(38, 37, 37);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.p2 button{
+    background-color: orange;
+    outline: none;
+    font-weight: 600;
+    padding: 10px 13px;
+    cursor: pointer;
+    border: transparent;
+}
+.p2 button:hover{
+    background-color: darkorange;
+}
+.part4{
+    height: 80vh;
+    background-color: rgb(196, 194, 190);
+}
+.write-4{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 29px 0px;
+
+}
+.img-inside-1{
+    height: 300px;
+    width: 300px;
+    /* background-color: black; */
+    background-image: url(/IMG/christmas-3879196_1280.jpg);
+    background-size: cover;
+}
+.img-inside-2{
+    height: 300px;
+    width: 300px;
+    background-image: url(/IMG/breakfast-table-3960761_1280.jpg);
+    background-size: cover;
+}
+.img-inside-3{
+    height: 300px;
+    width: 300px;
+    background-image: url(/IMG/gruner-tee-7807229_1280.jpg);
+    background-size: cover;
+}
+.img-inside-4{
+    height: 300px;
+    width: 300px;
+    background-image: url(/IMG/coffee-grinder-3095243_1920.jpg);
+    background-size: cover;
+}
+.img{
+    display: flex;
+}
+.img-4-1{
+    margin: 20px 20px;
+    padding: 0px 4px;
+}
+.img-4-2{
+    margin: 20px 20px;
+    padding: 0px 4px;
+/* background-color: blue; */
+}
+.img-4-3{
+    margin: 20px 20px;
+    padding: 0px 4px;
+    /* background-color: aqua; */
+}
+.img-4-4{
+    margin: 20px 20px;
+    padding: 0px 4px;
+    /* background-color: rgb(101, 105, 105); */
+}
+.img h2{
+    font-weight: 400;
+}
+.last-4bt{
+    text-align: center;
+}
+.part4 .btn-4 button{
+    text-align: center;
+    background-color: orange;
+    outline: none;
+    font-weight: 600;
+    margin: 15px 0px;
+    padding: 10px 27px;
+    cursor: pointer;
+    border: transparent;
+}
+.part4 .btn-4 button:hover{
+    background-color: darkorange;
+}
+
+.part5{
+    height: 120vh;
+    background-color: rgb(173, 55, 55);
+}
+.img-5-1{
+    height: 50vh;
+    /* background-color: blue; */
+    background-image: url(/IMG/nature-5111414_1280.jpg);
+     background-size: cover; 
+     background-repeat: no-repeat;
+     background-position: 0px -500;
+     /* mix-blend-mode: darken; */
+     /* filter: brightness(0.5); */
+}
+.box-5{
+    display: flex;
+    justify-content: center;
+}
+.box-5-1{
+    height: 400px;
+    width: 400px;
+    margin: -220px;
+    background-color: rgb(199, 207, 204);
+}
+.logo-5{
+    border-radius: 1000px;
+    width: 35px;
+    height: 45px;
+    padding: 0px 10px;
+    margin: 20px 7px;
+    background-color: rgb(218, 148, 19);
+}
+.logo-5 img{
+    width: 30px;
+   margin: 6px 2px;
+}
+.text-5{
+    padding: 61px 32px;
+}
+.name-5{
+    margin: 14px 5px;
+}
+
+
+.part6{
+    background-color: rgb(21, 19, 19);
+    height: 70vh;
+}
+.text-6{
+    color: aliceblue;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.text-6-1{
+    margin: 200px;
+}
+.text-6-1 h1{
+    margin: 28px 0px;
+}
+.text-6-1 p{
+    margin: 19px;
+}
+.btn-6{
+    margin: -134px 200px;
+    text-align: center;
+}
+.btn-6 input{
+    padding: 10px 140px;
+    background: transparent;
+    border: 2px solid gray;
+}
+.btn-6 button{
+    background-color: orange;
+    outline: none;
+    font-weight: 600;
+    padding: 10px 13px;
+    cursor: pointer;
+    border: 2px solid orange;
+}
+.btn-6 button:hover{
+    background-color: darkorange;
+}
